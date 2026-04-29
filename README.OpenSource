@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "SwiftShader",
+        "License": "Apache-2.0",
+        "License File": "LICENSE.txt",
+        "Version Number": "04fbb7daf5a53689e067190e7ef1047c5d49e292",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://swiftshader.googlesource.com/SwiftShader.git@04fbb7daf5a53689e067190e7ef1047c5d49e292",
+        "Description": "第三方软件SwiftShader，基于CPU的Vulkan图形API实现"
+    }
+]
